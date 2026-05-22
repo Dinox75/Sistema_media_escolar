@@ -153,7 +153,7 @@ git clone https://github.com/Dinox75/Sistema_media_escolar.git
 ### 2. Acesse a pasta do projeto
  
 ```bash
-cd sistema-media-escolar-python
+cd Sistema_media_escolar
 ```
  
 ### 3. Execute o arquivo principal
