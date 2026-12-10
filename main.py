@@ -1,3 +1,6 @@
+from math import isfinite
+
+
 def mostrar_linha():
     print("-" * 50)
 
@@ -15,7 +18,7 @@ def ler_numero(mensagem):
         try:
             valor = float(entrada)
 
-            if valor < 0 or valor > 10:
+            if not isfinite(valor) or not 0 <= valor <= 10:
                 print("Valor inválido. Digite um número entre 0 e 10.\n")
                 continue
 
